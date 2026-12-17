@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Parul University</h1>
+    <h2>Student Registration Form</h2>
+    <p>Department of Computer Science & Engineering</p>
+
+    <form>
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter full name">
+            <br><br>
+
+            <label>Enrollment Number:</label>
+            <input type="text">
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email">
+            <br><br>
+
+            <label>Mobile Number:</label>
+            <input type="tel">
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+
+            <label>Address:</label>
+            <br>
+            <textarea rows="5" cols="55"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Academic Information -->
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label>Branch:</label>
+            <select>
+                <option>Select Branch</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Mechanical Engineering</option>
+                <option>Civil Engineering</option>
+                <option>Electrical Engineering</option>
+            </select>
+            <br><br>
+
+            <label>Semester:</label>
+            <select>
+                <option>Select Semester</option>
+                <option>1st Semester</option>
+                <option>2nd Semester</option>
+                <option>3rd Semester</option>
+                <option>4th Semester</option>
+                <option>5th Semester</option>
+                <option>6th Semester</option>
+                <option>7th Semester</option>
+                <option>8th Semester</option>
+            </select>
+            <br><br>
+
+            <label>Division:</label>
+            <input type="text" placeholder="Enter Division">
+            <br><br>
+
+            <label>Technical Skills:</label>
+            <br>
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JavaScript
+            <input type="checkbox"> Python
+            <input type="checkbox"> Java
+            <input type="checkbox"> SQL
+            <br><br>
+
+            <label>GitHub Profile:</label>
+            <input type="url" placeholder="https://github.com/username">
+            <br><br>
+
+            <label>Upload Resume:</label>
+            <input type="file" accept=".pdf,.doc,.docx">
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
